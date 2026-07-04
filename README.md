@@ -26,26 +26,6 @@ This project implements different chunking techniques and prepares PDF documents
 - Export processed chunks to JSON
 - Analyze chunk statistics
 - Visualize chunk distribution
-
----
-
-## 📂 Project Structure
-
-```
-Text_Chunking_Utility/
-│
-├── data/
-│   └── World Bank Group Annual Report 2025.pdf
-│
-├── output/
-│   └── chunks.json
-│
-├── notebook.ipynb
-├── README.md
-├── requirements.txt
-└── .gitignore
-```
-
 ---
 
 ## 🛠️ Technologies Used
@@ -206,7 +186,7 @@ The project also performs basic analysis, including:
 Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/Text_Chunking_Utility.git
+git clone  https://github.com/1415-kunal/Unprof_pyai_day13.git
 ```
 
 Move into the project directory
